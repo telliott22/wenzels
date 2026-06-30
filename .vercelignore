@@ -1,0 +1,5 @@
+.git
+.claude
+data/raw/wb
+__pycache__
+*.pyc

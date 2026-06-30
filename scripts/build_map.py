@@ -83,6 +83,7 @@ HTML = r"""<!doctype html>
       <span><i class="dot rest"></i><b id="restCount">3</b>&nbsp;rest of England</span>
     </div>
   </div>
+  <a href="data.html" style="display:inline-block;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--red);text-decoration:none;border-top:1px solid #e2cfa8;padding-top:10px">&#128202; Explore &amp; download the data &rarr;</a>
 </div>
 
 <div id="controls">
@@ -187,6 +188,8 @@ play_.onclick=()=>{timer?stop():play();};
 
 render(0,false);
 </script>
+<!-- Vercel Web Analytics (activates once enabled in the Vercel project dashboard) -->
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>"""
 

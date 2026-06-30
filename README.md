@@ -17,6 +17,7 @@ where and when branches opened.
 | Year | Shops | Basis |
 |---|---|---|
 | 1975 | 1 | company history (Sudbury Hill) |
+| 2008 | ~11 | first website, via web.archive.org |
 | 2009 | 13 | web.archive.org snapshot |
 | 2013 | 26 | British Baker (reported) |
 | 2015 | 31 | web.archive.org snapshot |
@@ -30,6 +31,23 @@ where and when branches opened.
 | 2025 | 109 | Wikipedia / store locator |
 | 2026 | 106 | live wenzels.co.uk store API (Jun 2026) |
 
+## Before 2009 — the first 33 years
+
+Per-shop opening dates for 1975–2008 are **not in the public record**, and this was researched
+thoroughly rather than guessed. What the sources do establish:
+
+- **The first shop opened in Sudbury Hill, NW London, in 1975** (Peter Wenzel; daughter Sarah Wenzel
+  is now CEO) — confirmed by the [Watford Observer](https://www.watfordobserver.co.uk/news/25570682.wenzels-bakers-founder-peter-wenzel-humbled-award/). That original shop has since closed (`HA1 3QS`, last seen 2020).
+- **Wenzel's stayed tiny and hyper-local for ~33 years.** Its first website (2008) listed only ~11–13
+  shops, all in the Harrow / Pinner / Ruislip / Wealdstone / Sudbury belt along the Metropolitan line,
+  with Watford the lone outlier — matching the earliest mapped set here (2009).
+- The website wasn't archived before 2008, Companies House holds no shop-level dates, and the company
+  hasn't published the order shops opened. An independent investigator,
+  [diamond geezer](https://diamondgeezer.blogspot.com/2026/01/wenzels.html), who mapped the same Wayback
+  snapshots, reached the same conclusion.
+
+So treat a `first_seen` of 2009 as **"present by 2008 / original NW-London core"**, not "opened in 2009".
+
 ## Files
 
 - **`data/wenzels_branches.csv`** — one row per branch ever observed (122 total: 106 open, 16 closed/relocated).
@@ -40,7 +58,9 @@ where and when branches opened.
   - `branches` — `[{name, slug, county, postcode, lat, lng, open, first_seen, last_seen, years, coord_approx}]`.
     `years` = the snapshot years that branch was present → for a year-Y map, show branches where `Y in years`.
 - **`data/raw/`** — the live store-API responses + the simplified coastline used by the build. (The bulky Wayback HTML snapshots are *not* committed — re-fetch them with `scripts/fetch_snapshots.py`.)
-- **`scripts/build_dataset.py`** — rebuilds the CSV + JSON from `data/raw/`. Re-fetches nothing; deterministic.
+- **`index.html`** — the interactive time-lapse map (self-contained; open locally or deploy).
+- **`data.html`** — browse & download the dataset as JSON / CSV / GeoJSON.
+- **`scripts/`** — `fetch_snapshots.py`, `build_dataset.py` (→ CSV+JSON), `build_map.py` (→ index.html), `build_data_page.py` (→ data.html). Deterministic.
 
 ## Where the data came from
 
@@ -72,5 +92,12 @@ where and when branches opened.
 ```bash
 python3 scripts/fetch_snapshots.py   # re-download Wayback store-locator snapshots into data/raw/wb/
 python3 scripts/build_dataset.py     # reconcile -> data/wenzels_branches.csv + wenzels_timeline.json
-python3 scripts/build_map.py         # regenerate the self-contained index.html
+python3 scripts/build_map.py         # regenerate the interactive map (index.html)
+python3 scripts/build_data_page.py   # regenerate the data download page (data.html)
 ```
+
+## Deploy
+
+Static site — `index.html` at the repo root deploys on **Vercel** with zero config. Both pages carry the
+Vercel Web Analytics tag (`/_vercel/insights/script.js`), which stays inert until you enable **Web Analytics**
+in the Vercel project dashboard.

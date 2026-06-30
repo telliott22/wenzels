@@ -160,7 +160,7 @@ with open(f"{OUT}/wenzels_branches.csv","w",newline="") as fo:
         w.writerow([b['name'],b['slug'],b.get('county') or '',b['postcode'] or '',
             f"{b['lat']:.6f}" if b['lat'] else '',f"{b['lng']:.6f}" if b['lng'] else '',
             'open' if b['open'] else 'closed',b['first_seen'],b['last_seen'],'|'.join(map(str,sorted(b['years'])))])
-ms=[(1975,1),(2009,len(present[2009])),(2013,26),(2015,len(present[2015])),(2016,len(present[2016])),
+ms=[(1975,1),(2008,11),(2009,len(present[2009])),(2013,26),(2015,len(present[2015])),(2016,len(present[2016])),
  (2019,len(present[2019])),(2020,len(present[2020])),(2021,len(present[2021])),(2022,len(present[2022])),
  (2023,len(present[2023])),(2024,len(present[2024])),(2025,109),(2026,len(present[2026]))]
 json.dump({"milestones":[{"year":y,"count":c} for y,c in ms],"snapshot_years":order,

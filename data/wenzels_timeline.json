@@ -1,0 +1,2482 @@
+{
+  "milestones": [
+    {
+      "year": 1975,
+      "count": 1
+    },
+    {
+      "year": 2009,
+      "count": 13
+    },
+    {
+      "year": 2013,
+      "count": 26
+    },
+    {
+      "year": 2015,
+      "count": 31
+    },
+    {
+      "year": 2016,
+      "count": 41
+    },
+    {
+      "year": 2019,
+      "count": 60
+    },
+    {
+      "year": 2020,
+      "count": 68
+    },
+    {
+      "year": 2021,
+      "count": 79
+    },
+    {
+      "year": 2022,
+      "count": 90
+    },
+    {
+      "year": 2023,
+      "count": 108
+    },
+    {
+      "year": 2024,
+      "count": 108
+    },
+    {
+      "year": 2025,
+      "count": 109
+    },
+    {
+      "year": 2026,
+      "count": 106
+    }
+  ],
+  "snapshot_years": [
+    2009,
+    2015,
+    2016,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+  ],
+  "branches": [
+    {
+      "name": "Harrow",
+      "slug": "harrow",
+      "county": null,
+      "postcode": "HA1 2TB",
+      "lat": 51.589028,
+      "lng": -0.332497,
+      "open": false,
+      "first_seen": 2009,
+      "last_seen": 2021,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Harrow on the Hill",
+      "slug": "harrow-on-the-hill",
+      "county": "Greater London",
+      "postcode": "HA1 1BD",
+      "lat": 51.579874,
+      "lng": -0.337027,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "North Harrow",
+      "slug": "north-harrow",
+      "county": "Greater London",
+      "postcode": "HA2 7SY",
+      "lat": 51.586131,
+      "lng": -0.361614,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Northwood",
+      "slug": "northwood",
+      "county": "Greater London",
+      "postcode": "HA6 2XY",
+      "lat": 51.611092,
+      "lng": -0.42513,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Northwood Hills",
+      "slug": "northwood-hills",
+      "county": "Greater London",
+      "postcode": "HA6 1LW",
+      "lat": 51.599966,
+      "lng": -0.4095,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Pinner",
+      "slug": "pinner",
+      "county": "Greater London",
+      "postcode": "HA5 3JR",
+      "lat": 51.595055,
+      "lng": -0.384307,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Rayners Lane",
+      "slug": "rayners-lane",
+      "county": "Greater London",
+      "postcode": "HA5 5ER",
+      "lat": 51.576957,
+      "lng": -0.371375,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ruislip",
+      "slug": "ruislip",
+      "county": "Greater London",
+      "postcode": "HA4 7BX",
+      "lat": 51.574366,
+      "lng": -0.425452,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "South Harrow",
+      "slug": "south-harrow",
+      "county": "Greater London",
+      "postcode": "HA2 8EB",
+      "lat": 51.564422,
+      "lng": -0.353344,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Sudbury Hill",
+      "slug": "sudbury-hill",
+      "county": null,
+      "postcode": "HA1 3QS",
+      "lat": 51.536471,
+      "lng": -0.346118,
+      "open": false,
+      "first_seen": 2009,
+      "last_seen": 2020,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Sudbury Town",
+      "slug": "sudbury-town",
+      "county": "Greater London",
+      "postcode": "HA0 3EL",
+      "lat": 51.554993,
+      "lng": -0.315219,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Watford",
+      "slug": "watford",
+      "county": null,
+      "postcode": "WD17 2RN",
+      "lat": 51.655388,
+      "lng": -0.395742,
+      "open": false,
+      "first_seen": 2009,
+      "last_seen": 2009,
+      "years": [
+        2009
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Wealdstone",
+      "slug": "wealdstone",
+      "county": "Greater London",
+      "postcode": "HA3 7AF",
+      "lat": 51.594833,
+      "lng": -0.335044,
+      "open": true,
+      "first_seen": 2009,
+      "last_seen": 2026,
+      "years": [
+        2009,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "47 Broadway West Ealing",
+      "slug": "hist",
+      "county": null,
+      "postcode": "W13 9BD",
+      "lat": 51.510208,
+      "lng": -0.32388,
+      "open": false,
+      "first_seen": 2015,
+      "last_seen": 2015,
+      "years": [
+        2015
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Baker Street",
+      "slug": "baker-street",
+      "county": "Greater London",
+      "postcode": "NW1 5LA",
+      "lat": 51.522709,
+      "lng": -0.156563,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Burnt Oak",
+      "slug": "burnt-oak",
+      "county": "Greater London",
+      "postcode": "HA8 0LA",
+      "lat": 51.602466,
+      "lng": -0.264328,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Bushey Heath",
+      "slug": "bushey-heath",
+      "county": "Hertfordshire",
+      "postcode": "WD23 1GE",
+      "lat": 51.635409,
+      "lng": -0.343214,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Eastcote",
+      "slug": "eastcote",
+      "county": "Greater London",
+      "postcode": "HA5 1QL",
+      "lat": 51.578471,
+      "lng": -0.399058,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Edgware",
+      "slug": "edgware",
+      "county": "Greater London",
+      "postcode": "HA8 7BD",
+      "lat": 51.611867,
+      "lng": -0.275036,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Greenford",
+      "slug": "greenford",
+      "county": null,
+      "postcode": "UB6 9QA",
+      "lat": 51.528644,
+      "lng": -0.354853,
+      "open": false,
+      "first_seen": 2015,
+      "last_seen": 2022,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hillingdon",
+      "slug": "hillingdon",
+      "county": "Greater London",
+      "postcode": "UB10 0LG",
+      "lat": 51.533322,
+      "lng": -0.453575,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ickenham",
+      "slug": "ickenham",
+      "county": "Greater London",
+      "postcode": "UB10 8DF",
+      "lat": 51.564352,
+      "lng": -0.444454,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Little Chalfont",
+      "slug": "little-chalfont",
+      "county": "Buckinghamshire",
+      "postcode": "HP7 9PH",
+      "lat": 51.666895,
+      "lng": -0.563866,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Mill Hill",
+      "slug": "mill-hill",
+      "county": "Greater London",
+      "postcode": "NW7 3LN",
+      "lat": 51.614196,
+      "lng": -0.248907,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Queensbury",
+      "slug": "queensbury",
+      "county": "Greater London",
+      "postcode": "HA3 9BY",
+      "lat": 51.595552,
+      "lng": -0.296043,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Radlett",
+      "slug": "radlett",
+      "county": "Hertfordshire",
+      "postcode": "WD7 7LA",
+      "lat": 51.683563,
+      "lng": -0.316917,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Rickmansworth",
+      "slug": "rickmansworth",
+      "county": "Hertfordshire",
+      "postcode": "WD3 1AQ",
+      "lat": 51.639233,
+      "lng": -0.470712,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Stanmore",
+      "slug": "stanmore",
+      "county": "Greater London",
+      "postcode": "HA7 4DU",
+      "lat": 51.617752,
+      "lng": -0.309838,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Uxbridge Pavillions",
+      "slug": "uxbridge-pavillions",
+      "county": "Greater London",
+      "postcode": "UB8 1LH",
+      "lat": 51.546198,
+      "lng": -0.481333,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Uxbridge Station",
+      "slug": "uxbridge-station",
+      "county": "Greater London",
+      "postcode": "UB8 1JN",
+      "lat": 51.545231,
+      "lng": -0.477816,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Watford High Street",
+      "slug": "watford-high-street",
+      "county": "Hertfordshire",
+      "postcode": "WD17 2DQ",
+      "lat": 51.65504,
+      "lng": -0.395347,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Wembley Central",
+      "slug": "wembley-central",
+      "county": "Greater London",
+      "postcode": "HA9 7AJ",
+      "lat": 51.552314,
+      "lng": -0.296499,
+      "open": true,
+      "first_seen": 2015,
+      "last_seen": 2026,
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Belmont Circle",
+      "slug": "belmont-circle",
+      "county": "Greater London",
+      "postcode": "HA3 8RF",
+      "lat": 51.601683,
+      "lng": -0.318346,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Edgware 2",
+      "slug": "edgware-2",
+      "county": null,
+      "postcode": null,
+      "lat": 51.613662,
+      "lng": -0.274956,
+      "open": false,
+      "first_seen": 2016,
+      "last_seen": 2016,
+      "years": [
+        2016
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Gerrards Cross",
+      "slug": "gerrards-cross",
+      "county": "Buckinghamshire",
+      "postcode": "SL9 8PE",
+      "lat": 51.587814,
+      "lng": -0.553916,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Golders Green",
+      "slug": "golders-green",
+      "county": "Greater London",
+      "postcode": "NW11 8EE",
+      "lat": 51.572069,
+      "lng": -0.197382,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Kilburn",
+      "slug": "kilburn",
+      "county": null,
+      "postcode": "NW6 4HY",
+      "lat": 51.539503,
+      "lng": -0.194598,
+      "open": false,
+      "first_seen": 2016,
+      "last_seen": 2024,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Northolt",
+      "slug": "northolt",
+      "county": "Greater London",
+      "postcode": "UB5 5EJ",
+      "lat": 51.545089,
+      "lng": -0.372828,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ruislip Gardens",
+      "slug": "ruislip-gardens",
+      "county": "Greater London",
+      "postcode": "HA4 6LR",
+      "lat": 51.562481,
+      "lng": -0.413179,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Watford Parade",
+      "slug": "watford-parade",
+      "county": "Hertfordshire",
+      "postcode": "WD17 1AW",
+      "lat": 51.658524,
+      "lng": -0.400936,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Wembley Designer Outlet",
+      "slug": "wembley-designer-outlet",
+      "county": "Greater London",
+      "postcode": "HA9 0WS",
+      "lat": 51.557591,
+      "lng": -0.284476,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "West Ealing",
+      "slug": "west-ealing",
+      "county": null,
+      "postcode": "W13 9BP",
+      "lat": 51.510135,
+      "lng": -0.323871,
+      "open": false,
+      "first_seen": 2016,
+      "last_seen": 2022,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Yiewsley",
+      "slug": "yiewsley",
+      "county": "Greater London",
+      "postcode": "UB7 7FB",
+      "lat": 51.512929,
+      "lng": -0.472443,
+      "open": true,
+      "first_seen": 2016,
+      "last_seen": 2026,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Archway",
+      "slug": "archway",
+      "county": "Greater London",
+      "postcode": "N19 3TD",
+      "lat": 51.56573,
+      "lng": -0.134318,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Aylesbury",
+      "slug": "aylesbury",
+      "county": "Buckinghamshire",
+      "postcode": "HP20 1TB",
+      "lat": 51.816226,
+      "lng": -0.812917,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Berkhamsted",
+      "slug": "berkhamsted",
+      "county": "Hertfordshire",
+      "postcode": "HP4 1FD",
+      "lat": 51.761258,
+      "lng": -0.567558,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Canons Park",
+      "slug": "canons-park",
+      "county": "Greater London",
+      "postcode": "HA8 6RW",
+      "lat": 51.607544,
+      "lng": -0.296596,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Colindale",
+      "slug": "colindale",
+      "county": "Greater London",
+      "postcode": "NW9 4AX",
+      "lat": 51.594719,
+      "lng": -0.250185,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Denham",
+      "slug": "denham",
+      "county": "Buckinghamshire",
+      "postcode": "UB9 5ET",
+      "lat": 51.579297,
+      "lng": -0.500089,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hanwell",
+      "slug": "hanwell",
+      "county": "Greater London",
+      "postcode": "W7 1JH",
+      "lat": 51.522368,
+      "lng": -0.340001,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Harrow St Anns",
+      "slug": "harrow-st-anns",
+      "county": "Greater London",
+      "postcode": "HA1 1JX",
+      "lat": 51.58155,
+      "lng": -0.335976,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Harrow Weald",
+      "slug": "harrow-weald",
+      "county": "Greater London",
+      "postcode": "HA3 6EJ",
+      "lat": 51.605443,
+      "lng": -0.340435,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hemel Hempstead",
+      "slug": "hemel-hempstead",
+      "county": "Hertfordshire",
+      "postcode": "HP1 1BL",
+      "lat": 51.74889,
+      "lng": -0.472451,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "High Wycombe Eden Centre",
+      "slug": "high-wycombe-eden-centre",
+      "county": "Buckinghamshire",
+      "postcode": "HP11 2BY",
+      "lat": 51.629924,
+      "lng": -0.754169,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Luton",
+      "slug": "luton",
+      "county": "Bedfordshire",
+      "postcode": "LU1 2TJ",
+      "lat": 51.879542,
+      "lng": -0.415043,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "North Finchley",
+      "slug": "north-finchley",
+      "county": "Greater London",
+      "postcode": "N12 9QG",
+      "lat": 51.615052,
+      "lng": -0.176452,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Prestwick Road",
+      "slug": "prestwick-road",
+      "county": "Hertfordshire",
+      "postcode": "WD19 6UT",
+      "lat": 51.616817,
+      "lng": -0.393902,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ruislip Manor",
+      "slug": "ruislip-manor",
+      "county": "Greater London",
+      "postcode": "HA4 9AB",
+      "lat": 51.572844,
+      "lng": -0.412527,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Shepherds Bush",
+      "slug": "shepherds-bush",
+      "county": "Greater London",
+      "postcode": "W12 8LP",
+      "lat": 51.504508,
+      "lng": -0.219452,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "St Albans",
+      "slug": "st-albans",
+      "county": "Hertfordshire",
+      "postcode": "AL1 3LE",
+      "lat": 51.751841,
+      "lng": -0.339222,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Watford St Albans Road",
+      "slug": "watford-st-albans-road",
+      "county": null,
+      "postcode": "WD24 5SD",
+      "lat": 51.671237,
+      "lng": -0.396828,
+      "open": false,
+      "first_seen": 2019,
+      "last_seen": 2024,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "West Hampstead",
+      "slug": "west-hampstead",
+      "county": null,
+      "postcode": "NW6 1LJ",
+      "lat": 51.551892,
+      "lng": -0.191797,
+      "open": false,
+      "first_seen": 2019,
+      "last_seen": 2024,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "West Hampstead Station",
+      "slug": "west-hampstead-station",
+      "county": "Greater London",
+      "postcode": "NW6 1SD",
+      "lat": 51.547832,
+      "lng": -0.190891,
+      "open": true,
+      "first_seen": 2019,
+      "last_seen": 2026,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Barnet",
+      "slug": "barnet",
+      "county": "Greater London",
+      "postcode": "EN5 5UR",
+      "lat": 51.654299,
+      "lng": -0.20171,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Borehamwood",
+      "slug": "borehamwood",
+      "county": "Hertfordshire",
+      "postcode": "WD6 1AQ",
+      "lat": 51.6562,
+      "lng": -0.275305,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Bygrave Park",
+      "slug": "bygrave-park",
+      "county": "Hertfordshire",
+      "postcode": "AL2 1DL",
+      "lat": 51.730625,
+      "lng": -0.307741,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Chesham",
+      "slug": "chesham",
+      "county": "Buckinghamshire",
+      "postcode": "HP5 3EA",
+      "lat": 51.707968,
+      "lng": -0.61068,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Enfield",
+      "slug": "enfield",
+      "county": "Greater London",
+      "postcode": "EN2 6AF",
+      "lat": 51.652312,
+      "lng": -0.084311,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Garston Parade",
+      "slug": "garston-parade",
+      "county": "Hertfordshire",
+      "postcode": "WD25 9LQ",
+      "lat": 51.68994,
+      "lng": -0.385572,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Stevenage",
+      "slug": "stevenage",
+      "county": "Hertfordshire",
+      "postcode": "SG1 1EE",
+      "lat": 51.902528,
+      "lng": -0.201871,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Watford FC",
+      "slug": "watford-fc",
+      "county": "Hertfordshire",
+      "postcode": "WD18 0ER",
+      "lat": 51.650453,
+      "lng": -0.402347,
+      "open": true,
+      "first_seen": 2020,
+      "last_seen": 2026,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Angel",
+      "slug": "angel",
+      "county": null,
+      "postcode": "N1 9EY",
+      "lat": 51.533293,
+      "lng": -0.111057,
+      "open": false,
+      "first_seen": 2021,
+      "last_seen": 2024,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Brentwood",
+      "slug": "brentwood",
+      "county": "Essex",
+      "postcode": "CM14 4AJ",
+      "lat": 51.620365,
+      "lng": 0.303137,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Chingford Mount",
+      "slug": "chingford-mount",
+      "county": "Greater London",
+      "postcode": "E4 8LP",
+      "lat": 51.616941,
+      "lng": -0.01767,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Crouch End",
+      "slug": "crouch-end",
+      "county": "Greater London",
+      "postcode": "N8 8DU",
+      "lat": 51.579005,
+      "lng": -0.12393,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Debden",
+      "slug": "debden",
+      "county": "Essex",
+      "postcode": "IG10 3SW",
+      "lat": 51.647047,
+      "lng": 0.081623,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ealing Broadway",
+      "slug": "ealing-broadway",
+      "county": "Greater London",
+      "postcode": "W5 2NP",
+      "lat": 51.510056,
+      "lng": -0.32383,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Edgware Station",
+      "slug": "edgware-station",
+      "county": "Greater London",
+      "postcode": "HA8 7AW",
+      "lat": 51.614196,
+      "lng": -0.248907,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hainault",
+      "slug": "hainault",
+      "county": "Essex",
+      "postcode": "IG7 4DJ",
+      "lat": 51.608334,
+      "lng": 0.105082,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hornchurch",
+      "slug": "hornchurch",
+      "county": "Greater London",
+      "postcode": "RM11 1TX",
+      "lat": 51.562642,
+      "lng": 0.219413,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Kentish Town",
+      "slug": "kentish-town",
+      "county": "Greater London",
+      "postcode": "NW5 2TJ",
+      "lat": 51.55065,
+      "lng": -0.140952,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Loughton",
+      "slug": "loughton",
+      "county": "Essex",
+      "postcode": "IG10 1AD",
+      "lat": 51.647724,
+      "lng": 0.055673,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Romford",
+      "slug": "romford",
+      "county": "Greater London",
+      "postcode": "RM1 1NL",
+      "lat": 51.576595,
+      "lng": 0.182375,
+      "open": true,
+      "first_seen": 2021,
+      "last_seen": 2026,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Basildon",
+      "slug": "basildon",
+      "county": "Essex",
+      "postcode": "SS14 3AF",
+      "lat": 51.581008,
+      "lng": 0.444412,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Billericay",
+      "slug": "billericay",
+      "county": "Essex",
+      "postcode": "CM12 9BT",
+      "lat": 51.625033,
+      "lng": 0.417313,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Brent Cross",
+      "slug": "brent-cross",
+      "county": "Greater London",
+      "postcode": "NW4 3FP",
+      "lat": 51.576415,
+      "lng": -0.223792,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Chelmsford",
+      "slug": "chelmsford",
+      "county": "Essex",
+      "postcode": "CM1 1DH",
+      "lat": 51.732677,
+      "lng": 0.474185,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Feltham",
+      "slug": "feltham",
+      "county": "Greater London",
+      "postcode": "TW13 4BH",
+      "lat": 51.446323,
+      "lng": -0.411071,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Oxford Road",
+      "slug": "oxford-road",
+      "county": null,
+      "postcode": null,
+      "lat": 51.553246,
+      "lng": -0.492489,
+      "open": false,
+      "first_seen": 2022,
+      "last_seen": 2022,
+      "years": [
+        2022
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Preston Road",
+      "slug": "preston-road",
+      "county": "Greater London",
+      "postcode": "HA9 8PE",
+      "lat": 51.57139,
+      "lng": -0.294928,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Reading East",
+      "slug": "reading-east",
+      "county": "Berkshire",
+      "postcode": "RG6 1FE",
+      "lat": 51.460022,
+      "lng": -0.920229,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Southend On Sea",
+      "slug": "southend-on-sea",
+      "county": null,
+      "postcode": null,
+      "lat": 51.538824,
+      "lng": 0.712814,
+      "open": false,
+      "first_seen": 2022,
+      "last_seen": 2023,
+      "years": [
+        2022,
+        2023
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Staines-Upon-Thames",
+      "slug": "staines-upon-thames",
+      "county": "Surrey",
+      "postcode": "TW18 4UP",
+      "lat": 51.434798,
+      "lng": -0.511032,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Welwyn Garden City",
+      "slug": "welwyn-garden-city",
+      "county": "Hertfordshire",
+      "postcode": "AL8 6HA",
+      "lat": 51.801251,
+      "lng": -0.204774,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Wycombe London Road",
+      "slug": "wycombe-london-road",
+      "county": "Buckinghamshire",
+      "postcode": "HP11 1LJ",
+      "lat": 51.622306,
+      "lng": -0.728089,
+      "open": true,
+      "first_seen": 2022,
+      "last_seen": 2026,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Basingstoke",
+      "slug": "basingstoke",
+      "county": "Hampshire",
+      "postcode": "RG21 7BA",
+      "lat": 51.267426,
+      "lng": -1.087922,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Bourne End",
+      "slug": "bourne-end",
+      "county": "Buckinghamshire",
+      "postcode": "SL8 5SB",
+      "lat": 51.579002,
+      "lng": -0.712598,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Greenford Station",
+      "slug": "greenford-station",
+      "county": "Greater London",
+      "postcode": "UB6 8PX",
+      "lat": 51.54211,
+      "lng": -0.346415,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Harpenden",
+      "slug": "harpenden",
+      "county": "Hertfordshire",
+      "postcode": "AL5 2SU",
+      "lat": 51.81585,
+      "lng": -0.356563,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hazlemere",
+      "slug": "hazlemere",
+      "county": "Buckinghamshire",
+      "postcode": "HP157LG",
+      "lat": 51.651581,
+      "lng": -0.713188,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Hitchin",
+      "slug": "hitchin",
+      "county": "Hertfordshire",
+      "postcode": "SG5 1AT",
+      "lat": 51.948823,
+      "lng": -0.277814,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Ilford",
+      "slug": "ilford",
+      "county": "Greater London",
+      "postcode": "IG1 1DS",
+      "lat": 51.558682,
+      "lng": 0.072214,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Kings Langley",
+      "slug": "kings-langley",
+      "county": "Hertfordshire",
+      "postcode": "WD4 8BH",
+      "lat": 51.712792,
+      "lng": -0.45244,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Kingston",
+      "slug": "kingston",
+      "county": null,
+      "postcode": null,
+      "lat": 51.409627,
+      "lng": -0.306262,
+      "open": false,
+      "first_seen": 2023,
+      "last_seen": 2024,
+      "years": [
+        2023,
+        2024
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Maidenhead",
+      "slug": "maidenhead",
+      "county": "Berkshire",
+      "postcode": "SL6 1QB",
+      "lat": 51.522913,
+      "lng": -0.71987,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "New Denham Oxford Road",
+      "slug": "new-denham-oxford-road",
+      "county": "Buckinghamshire",
+      "postcode": "UB9 4DH",
+      "lat": 51.55358,
+      "lng": -0.488061,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Northampton",
+      "slug": "northampton",
+      "county": "Northamptonshire",
+      "postcode": "NN1 2AJ",
+      "lat": 52.238056,
+      "lng": -0.894621,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Portsmouth",
+      "slug": "portsmouth",
+      "county": "Hampshire",
+      "postcode": "PO3 5NP",
+      "lat": 50.817805,
+      "lng": -1.054614,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Reading Broad Street",
+      "slug": "reading-broad-street",
+      "county": "Berkshire",
+      "postcode": "RG1 2AA",
+      "lat": 51.455746,
+      "lng": -0.972321,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Salisbury",
+      "slug": "salisbury-bakery",
+      "county": "Wiltshire",
+      "postcode": "SP1 2NY",
+      "lat": 51.062468,
+      "lng": -1.77387,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Southampton",
+      "slug": "southampton",
+      "county": "Hampshire",
+      "postcode": "SO14 7DX",
+      "lat": 50.903559,
+      "lng": -1.40836,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Westcliff On Sea",
+      "slug": "westcliff-on-sea",
+      "county": null,
+      "postcode": null,
+      "lat": 51.542886,
+      "lng": 0.685921,
+      "open": false,
+      "first_seen": 2023,
+      "last_seen": 2024,
+      "years": [
+        2023,
+        2024
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Whiteley Village",
+      "slug": "whiteley-village",
+      "county": "Hampshire",
+      "postcode": "PO157LL",
+      "lat": 50.8854,
+      "lng": -1.2466,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Winchester",
+      "slug": "winchester",
+      "county": null,
+      "postcode": null,
+      "lat": 51.061277,
+      "lng": -1.313169,
+      "open": false,
+      "first_seen": 2023,
+      "last_seen": 2024,
+      "years": [
+        2023,
+        2024
+      ],
+      "coord_approx": true
+    },
+    {
+      "name": "Windsor",
+      "slug": "windsor",
+      "county": "Berkshire",
+      "postcode": null,
+      "lat": 51.482237,
+      "lng": -0.608371,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Woking",
+      "slug": "woking",
+      "county": "Surrey",
+      "postcode": "GU21 6GH",
+      "lat": 51.320136,
+      "lng": -0.560389,
+      "open": true,
+      "first_seen": 2023,
+      "last_seen": 2026,
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Poole",
+      "slug": "poole",
+      "county": "Dorset",
+      "postcode": "BH151SZ",
+      "lat": 50.717915,
+      "lng": -1.978594,
+      "open": true,
+      "first_seen": 2024,
+      "last_seen": 2026,
+      "years": [
+        2024,
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Aylesbury Kingsbrook",
+      "slug": "aylesbury-kingsbrook",
+      "county": "Buckinghamshire",
+      "postcode": "HP22 7ER",
+      "lat": 51.824587,
+      "lng": -0.770884,
+      "open": true,
+      "first_seen": 2026,
+      "last_seen": 2026,
+      "years": [
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Guildford",
+      "slug": "guildford",
+      "county": "Surrey",
+      "postcode": "GU1 4RN",
+      "lat": 51.243049,
+      "lng": -0.5758,
+      "open": true,
+      "first_seen": 2026,
+      "last_seen": 2026,
+      "years": [
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Parkstone Road",
+      "slug": "parkstone-road",
+      "county": "Dorset",
+      "postcode": "BH15 2PB",
+      "lat": 50.723234,
+      "lng": -1.963032,
+      "open": true,
+      "first_seen": 2026,
+      "last_seen": 2026,
+      "years": [
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "St Albans Road Watford",
+      "slug": "st-albans-road-watford",
+      "county": "Hertfordshire",
+      "postcode": "WD24 5BQ",
+      "lat": 51.671234,
+      "lng": -0.39684,
+      "open": true,
+      "first_seen": 2026,
+      "last_seen": 2026,
+      "years": [
+        2026
+      ],
+      "coord_approx": false
+    },
+    {
+      "name": "Waterlooville",
+      "slug": "waterlooville",
+      "county": "Hampshire",
+      "postcode": "PO7 7FG",
+      "lat": 50.880967,
+      "lng": -1.035557,
+      "open": true,
+      "first_seen": 2026,
+      "last_seen": 2026,
+      "years": [
+        2026
+      ],
+      "coord_approx": false
+    }
+  ]
+}

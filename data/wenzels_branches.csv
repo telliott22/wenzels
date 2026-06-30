@@ -1,0 +1,123 @@
+name,slug,county,postcode,lat,lng,status,first_seen_year,last_seen_year,years_present
+Harrow,harrow,,HA1 2TB,51.589028,-0.332497,closed,2009,2021,2009|2015|2016|2019|2020|2021
+Harrow on the Hill,harrow-on-the-hill,Greater London,HA1 1BD,51.579874,-0.337027,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+North Harrow,north-harrow,Greater London,HA2 7SY,51.586131,-0.361614,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Northwood,northwood,Greater London,HA6 2XY,51.611092,-0.425130,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Northwood Hills,northwood-hills,Greater London,HA6 1LW,51.599966,-0.409500,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Pinner,pinner,Greater London,HA5 3JR,51.595055,-0.384307,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Rayners Lane,rayners-lane,Greater London,HA5 5ER,51.576957,-0.371375,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Ruislip,ruislip,Greater London,HA4 7BX,51.574366,-0.425452,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+South Harrow,south-harrow,Greater London,HA2 8EB,51.564422,-0.353344,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Sudbury Hill,sudbury-hill,,HA1 3QS,51.536471,-0.346118,closed,2009,2020,2009|2015|2016|2019|2020
+Sudbury Town,sudbury-town,Greater London,HA0 3EL,51.554993,-0.315219,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+Watford,watford,,WD17 2RN,51.655388,-0.395742,closed,2009,2009,2009
+Wealdstone,wealdstone,Greater London,HA3 7AF,51.594833,-0.335044,open,2009,2026,2009|2015|2016|2019|2020|2021|2022|2023|2024|2026
+47 Broadway West Ealing,hist,,W13 9BD,51.510208,-0.323880,closed,2015,2015,2015
+Baker Street,baker-street,Greater London,NW1 5LA,51.522709,-0.156563,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Burnt Oak,burnt-oak,Greater London,HA8 0LA,51.602466,-0.264328,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Bushey Heath,bushey-heath,Hertfordshire,WD23 1GE,51.635409,-0.343214,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Eastcote,eastcote,Greater London,HA5 1QL,51.578471,-0.399058,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Edgware,edgware,Greater London,HA8 7BD,51.611867,-0.275036,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Greenford,greenford,,UB6 9QA,51.528644,-0.354853,closed,2015,2022,2015|2016|2019|2020|2021|2022
+Hillingdon,hillingdon,Greater London,UB10 0LG,51.533322,-0.453575,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Ickenham,ickenham,Greater London,UB10 8DF,51.564352,-0.444454,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Little Chalfont,little-chalfont,Buckinghamshire,HP7 9PH,51.666895,-0.563866,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Mill Hill,mill-hill,Greater London,NW7 3LN,51.614196,-0.248907,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Queensbury,queensbury,Greater London,HA3 9BY,51.595552,-0.296043,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Radlett,radlett,Hertfordshire,WD7 7LA,51.683563,-0.316917,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Rickmansworth,rickmansworth,Hertfordshire,WD3 1AQ,51.639233,-0.470712,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Stanmore,stanmore,Greater London,HA7 4DU,51.617752,-0.309838,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Uxbridge Pavillions,uxbridge-pavillions,Greater London,UB8 1LH,51.546198,-0.481333,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Uxbridge Station,uxbridge-station,Greater London,UB8 1JN,51.545231,-0.477816,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Watford High Street,watford-high-street,Hertfordshire,WD17 2DQ,51.655040,-0.395347,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Wembley Central,wembley-central,Greater London,HA9 7AJ,51.552314,-0.296499,open,2015,2026,2015|2016|2019|2020|2021|2022|2023|2024|2026
+Belmont Circle,belmont-circle,Greater London,HA3 8RF,51.601683,-0.318346,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Edgware 2,edgware-2,,,51.613662,-0.274956,closed,2016,2016,2016
+Gerrards Cross,gerrards-cross,Buckinghamshire,SL9 8PE,51.587814,-0.553916,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Golders Green,golders-green,Greater London,NW11 8EE,51.572069,-0.197382,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Kilburn,kilburn,,NW6 4HY,51.539503,-0.194598,closed,2016,2024,2016|2019|2020|2021|2022|2023|2024
+Northolt,northolt,Greater London,UB5 5EJ,51.545089,-0.372828,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Ruislip Gardens,ruislip-gardens,Greater London,HA4 6LR,51.562481,-0.413179,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Watford Parade,watford-parade,Hertfordshire,WD17 1AW,51.658524,-0.400936,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Wembley Designer Outlet,wembley-designer-outlet,Greater London,HA9 0WS,51.557591,-0.284476,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+West Ealing,west-ealing,,W13 9BP,51.510135,-0.323871,closed,2016,2022,2016|2019|2020|2021|2022
+Yiewsley,yiewsley,Greater London,UB7 7FB,51.512929,-0.472443,open,2016,2026,2016|2019|2020|2021|2022|2023|2024|2026
+Archway,archway,Greater London,N19 3TD,51.565730,-0.134318,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Aylesbury,aylesbury,Buckinghamshire,HP20 1TB,51.816226,-0.812917,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Berkhamsted,berkhamsted,Hertfordshire,HP4 1FD,51.761258,-0.567558,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Canons Park,canons-park,Greater London,HA8 6RW,51.607544,-0.296596,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Colindale,colindale,Greater London,NW9 4AX,51.594719,-0.250185,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Denham,denham,Buckinghamshire,UB9 5ET,51.579297,-0.500089,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Hanwell,hanwell,Greater London,W7 1JH,51.522368,-0.340001,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Harrow St Anns,harrow-st-anns,Greater London,HA1 1JX,51.581550,-0.335976,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Harrow Weald,harrow-weald,Greater London,HA3 6EJ,51.605443,-0.340435,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Hemel Hempstead,hemel-hempstead,Hertfordshire,HP1 1BL,51.748890,-0.472451,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+High Wycombe Eden Centre,high-wycombe-eden-centre,Buckinghamshire,HP11 2BY,51.629924,-0.754169,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Luton,luton,Bedfordshire,LU1 2TJ,51.879542,-0.415043,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+North Finchley,north-finchley,Greater London,N12 9QG,51.615052,-0.176452,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Prestwick Road,prestwick-road,Hertfordshire,WD19 6UT,51.616817,-0.393902,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Ruislip Manor,ruislip-manor,Greater London,HA4 9AB,51.572844,-0.412527,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Shepherds Bush,shepherds-bush,Greater London,W12 8LP,51.504508,-0.219452,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+St Albans,st-albans,Hertfordshire,AL1 3LE,51.751841,-0.339222,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Watford St Albans Road,watford-st-albans-road,,WD24 5SD,51.671237,-0.396828,closed,2019,2024,2019|2020|2021|2022|2023|2024
+West Hampstead,west-hampstead,,NW6 1LJ,51.551892,-0.191797,closed,2019,2024,2019|2020|2021|2022|2023|2024
+West Hampstead Station,west-hampstead-station,Greater London,NW6 1SD,51.547832,-0.190891,open,2019,2026,2019|2020|2021|2022|2023|2024|2026
+Barnet,barnet,Greater London,EN5 5UR,51.654299,-0.201710,open,2020,2026,2020|2021|2022|2023|2024|2026
+Borehamwood,borehamwood,Hertfordshire,WD6 1AQ,51.656200,-0.275305,open,2020,2026,2020|2021|2022|2023|2024|2026
+Bygrave Park,bygrave-park,Hertfordshire,AL2 1DL,51.730625,-0.307741,open,2020,2026,2020|2021|2022|2023|2024|2026
+Chesham,chesham,Buckinghamshire,HP5 3EA,51.707968,-0.610680,open,2020,2026,2020|2021|2022|2023|2024|2026
+Enfield,enfield,Greater London,EN2 6AF,51.652312,-0.084311,open,2020,2026,2020|2021|2022|2023|2024|2026
+Garston Parade,garston-parade,Hertfordshire,WD25 9LQ,51.689940,-0.385572,open,2020,2026,2020|2021|2022|2023|2024|2026
+Stevenage,stevenage,Hertfordshire,SG1 1EE,51.902528,-0.201871,open,2020,2026,2020|2021|2022|2023|2024|2026
+Watford FC,watford-fc,Hertfordshire,WD18 0ER,51.650453,-0.402347,open,2020,2026,2020|2021|2022|2023|2024|2026
+Angel,angel,,N1 9EY,51.533293,-0.111057,closed,2021,2024,2021|2022|2023|2024
+Brentwood,brentwood,Essex,CM14 4AJ,51.620365,0.303137,open,2021,2026,2021|2022|2023|2024|2026
+Chingford Mount,chingford-mount,Greater London,E4 8LP,51.616941,-0.017670,open,2021,2026,2021|2022|2023|2024|2026
+Crouch End,crouch-end,Greater London,N8 8DU,51.579005,-0.123930,open,2021,2026,2021|2022|2023|2024|2026
+Debden,debden,Essex,IG10 3SW,51.647047,0.081623,open,2021,2026,2021|2022|2023|2024|2026
+Ealing Broadway,ealing-broadway,Greater London,W5 2NP,51.510056,-0.323830,open,2021,2026,2021|2022|2023|2024|2026
+Edgware Station,edgware-station,Greater London,HA8 7AW,51.614196,-0.248907,open,2021,2026,2021|2022|2023|2024|2026
+Hainault,hainault,Essex,IG7 4DJ,51.608334,0.105082,open,2021,2026,2021|2022|2023|2024|2026
+Hornchurch,hornchurch,Greater London,RM11 1TX,51.562642,0.219413,open,2021,2026,2021|2022|2023|2024|2026
+Kentish Town,kentish-town,Greater London,NW5 2TJ,51.550650,-0.140952,open,2021,2026,2021|2022|2023|2024|2026
+Loughton,loughton,Essex,IG10 1AD,51.647724,0.055673,open,2021,2026,2021|2022|2023|2024|2026
+Romford,romford,Greater London,RM1 1NL,51.576595,0.182375,open,2021,2026,2021|2022|2023|2024|2026
+Basildon,basildon,Essex,SS14 3AF,51.581008,0.444412,open,2022,2026,2022|2023|2024|2026
+Billericay,billericay,Essex,CM12 9BT,51.625033,0.417313,open,2022,2026,2022|2023|2024|2026
+Brent Cross,brent-cross,Greater London,NW4 3FP,51.576415,-0.223792,open,2022,2026,2022|2023|2024|2026
+Chelmsford,chelmsford,Essex,CM1 1DH,51.732677,0.474185,open,2022,2026,2022|2023|2024|2026
+Feltham,feltham,Greater London,TW13 4BH,51.446323,-0.411071,open,2022,2026,2022|2023|2024|2026
+Oxford Road,oxford-road,,,51.553246,-0.492489,closed,2022,2022,2022
+Preston Road,preston-road,Greater London,HA9 8PE,51.571390,-0.294928,open,2022,2026,2022|2023|2024|2026
+Reading East,reading-east,Berkshire,RG6 1FE,51.460022,-0.920229,open,2022,2026,2022|2023|2024|2026
+Southend On Sea,southend-on-sea,,,51.538824,0.712814,closed,2022,2023,2022|2023
+Staines-Upon-Thames,staines-upon-thames,Surrey,TW18 4UP,51.434798,-0.511032,open,2022,2026,2022|2023|2024|2026
+Welwyn Garden City,welwyn-garden-city,Hertfordshire,AL8 6HA,51.801251,-0.204774,open,2022,2026,2022|2023|2024|2026
+Wycombe London Road,wycombe-london-road,Buckinghamshire,HP11 1LJ,51.622306,-0.728089,open,2022,2026,2022|2023|2024|2026
+Basingstoke,basingstoke,Hampshire,RG21 7BA,51.267426,-1.087922,open,2023,2026,2023|2024|2026
+Bourne End,bourne-end,Buckinghamshire,SL8 5SB,51.579002,-0.712598,open,2023,2026,2023|2024|2026
+Greenford Station,greenford-station,Greater London,UB6 8PX,51.542110,-0.346415,open,2023,2026,2023|2024|2026
+Harpenden,harpenden,Hertfordshire,AL5 2SU,51.815850,-0.356563,open,2023,2026,2023|2024|2026
+Hazlemere,hazlemere,Buckinghamshire,HP157LG,51.651581,-0.713188,open,2023,2026,2023|2024|2026
+Hitchin,hitchin,Hertfordshire,SG5 1AT,51.948823,-0.277814,open,2023,2026,2023|2024|2026
+Ilford,ilford,Greater London,IG1 1DS,51.558682,0.072214,open,2023,2026,2023|2024|2026
+Kings Langley,kings-langley,Hertfordshire,WD4 8BH,51.712792,-0.452440,open,2023,2026,2023|2024|2026
+Kingston,kingston,,,51.409627,-0.306262,closed,2023,2024,2023|2024
+Maidenhead,maidenhead,Berkshire,SL6 1QB,51.522913,-0.719870,open,2023,2026,2023|2024|2026
+New Denham Oxford Road,new-denham-oxford-road,Buckinghamshire,UB9 4DH,51.553580,-0.488061,open,2023,2026,2023|2024|2026
+Northampton,northampton,Northamptonshire,NN1 2AJ,52.238056,-0.894621,open,2023,2026,2023|2024|2026
+Portsmouth,portsmouth,Hampshire,PO3 5NP,50.817805,-1.054614,open,2023,2026,2023|2024|2026
+Reading Broad Street,reading-broad-street,Berkshire,RG1 2AA,51.455746,-0.972321,open,2023,2026,2023|2024|2026
+Salisbury,salisbury-bakery,Wiltshire,SP1 2NY,51.062468,-1.773870,open,2023,2026,2023|2024|2026
+Southampton,southampton,Hampshire,SO14 7DX,50.903559,-1.408360,open,2023,2026,2023|2024|2026
+Westcliff On Sea,westcliff-on-sea,,,51.542886,0.685921,closed,2023,2024,2023|2024
+Whiteley Village,whiteley-village,Hampshire,PO157LL,50.885400,-1.246600,open,2023,2026,2023|2024|2026
+Winchester,winchester,,,51.061277,-1.313169,closed,2023,2024,2023|2024
+Windsor,windsor,Berkshire,,51.482237,-0.608371,open,2023,2026,2023|2024|2026
+Woking,woking,Surrey,GU21 6GH,51.320136,-0.560389,open,2023,2026,2023|2024|2026
+Poole,poole,Dorset,BH151SZ,50.717915,-1.978594,open,2024,2026,2024|2026
+Aylesbury Kingsbrook,aylesbury-kingsbrook,Buckinghamshire,HP22 7ER,51.824587,-0.770884,open,2026,2026,2026
+Guildford,guildford,Surrey,GU1 4RN,51.243049,-0.575800,open,2026,2026,2026
+Parkstone Road,parkstone-road,Dorset,BH15 2PB,50.723234,-1.963032,open,2026,2026,2026
+St Albans Road Watford,st-albans-road-watford,Hertfordshire,WD24 5BQ,51.671234,-0.396840,open,2026,2026,2026
+Waterlooville,waterlooville,Hampshire,PO7 7FG,50.880967,-1.035557,open,2026,2026,2026

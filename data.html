@@ -10,7 +10,17 @@
   body{margin:0;background:var(--cream);color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.55}
   .wrap{max-width:980px;margin:0 auto;padding:28px 20px 80px}
   a{color:var(--red)}
-  header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--line);padding-bottom:14px}
+  .wrap header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--line);padding-bottom:14px}
+  .topbar{position:sticky;top:0;z-index:50;height:46px;display:flex;align-items:center;justify-content:space-between;
+    padding:0 18px;background:rgba(251,243,230,.95);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);
+    box-shadow:0 1px 8px rgba(40,25,10,.08)}
+  .topbar .brand{font-family:Georgia,serif;font-weight:700;color:var(--red);text-decoration:none;font-size:16px}
+  .topbar .brand span{color:var(--mut);font-weight:400;font-size:12.5px}
+  .topbar nav{display:flex;gap:4px}
+  .topbar nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:6px 11px;border-radius:8px}
+  .topbar nav a:hover{background:#f0e3c8}
+  .topbar nav a.active{background:var(--red);color:#fff}
+  @media(max-width:560px){.topbar .brand span{display:none}}
   h1{font-family:Georgia,serif;color:var(--red);margin:0;font-size:27px}
   h2{font-family:Georgia,serif;color:var(--ink);font-size:20px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
   .back{font-size:14px;white-space:nowrap}
@@ -43,6 +53,14 @@
 </style>
 </head>
 <body>
+<header class="topbar">
+  <a class="brand" href="index.html">Wenzel&rsquo;s <span>&middot; 50 years of expansion</span></a>
+  <nav>
+    <a href="index.html">Map</a>
+    <a href="data.html" class="active">Data</a>
+    <a href="https://github.com/telliott22/wenzels" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
 <div class="wrap">
   <header>
     <h1>Wenzel's expansion — the data</h1>
@@ -168,7 +186,8 @@ function renderRows(){
 }
 renderRows();
 </script>
-<!-- Vercel Web Analytics (activates once enabled in the Vercel project dashboard) -->
+<!-- Vercel Web Analytics + Speed Insights (activate once enabled in the Vercel project dashboard) -->
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>

@@ -28,8 +28,19 @@ HTML = r"""<!doctype html>
   html,body{margin:0;height:100%;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink)}
   #map{position:absolute;inset:0;background:var(--sea)}
   .leaflet-container{background:var(--sea)}
+  .leaflet-top{top:46px}
+  .topbar{position:fixed;top:0;left:0;right:0;height:46px;z-index:1200;display:flex;align-items:center;
+    justify-content:space-between;padding:0 16px;background:rgba(251,243,230,.92);backdrop-filter:blur(4px);
+    border-bottom:1px solid #e7d8bb;box-shadow:0 1px 8px rgba(40,25,10,.08)}
+  .topbar .brand{font-family:Georgia,serif;font-weight:700;color:var(--red);text-decoration:none;font-size:16px}
+  .topbar .brand span{color:#7a6a52;font-weight:400;font-size:12.5px}
+  .topbar nav{display:flex;gap:4px}
+  .topbar nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:6px 11px;border-radius:8px}
+  .topbar nav a:hover{background:#f0e3c8}
+  .topbar nav a.active{background:var(--red);color:#fff}
+  @media(max-width:560px){.topbar .brand span{display:none}}
 
-  #title{position:absolute;top:16px;left:16px;z-index:1000;max-width:330px;
+  #title{position:absolute;top:60px;left:16px;z-index:1000;max-width:330px;
     background:var(--panel);border:1px solid #e2cfa8;border-radius:14px;padding:16px 18px;
     box-shadow:0 8px 30px rgba(40,25,10,.18);backdrop-filter:blur(3px)}
   #title h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.15;color:var(--red)}
@@ -69,6 +80,14 @@ HTML = r"""<!doctype html>
 </style>
 </head>
 <body>
+<header class="topbar">
+  <a class="brand" href="index.html">Wenzel&rsquo;s <span>&middot; 50 years of expansion</span></a>
+  <nav>
+    <a href="index.html" class="active">Map</a>
+    <a href="data.html">Data</a>
+    <a href="https://github.com/telliott22/wenzels" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
 <div id="map"></div>
 
 <div id="title">
@@ -188,8 +207,9 @@ play_.onclick=()=>{timer?stop():play();};
 
 render(0,false);
 </script>
-<!-- Vercel Web Analytics (activates once enabled in the Vercel project dashboard) -->
+<!-- Vercel Web Analytics + Speed Insights (activate once enabled in the Vercel project dashboard) -->
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>"""
 
